@@ -14,7 +14,7 @@
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
     <script src="js/main.js"></script>
 </head>
-<body>
+<body class="bg-white text-black">
     <!-- TAREA 1 -->
     <div class="bg-black text-white flex items-center justify-between px-4 py-2">
         <div class="flex items-center space-x-4">
@@ -24,7 +24,7 @@
                         <summary>
                             Explore
                         </summary>
-                        <ul class="p-2 bg-black rounded-t-none">
+                        <ul class="p-2 bg-black rounded-t-none z-50">
                             <li><a class="hover:underline">Home</a></li>
                             <li><a class="hover:underline">Missions</a></li>
                             <li><a class="hover:underline">Humans in Space</a></li>
@@ -45,7 +45,9 @@
         </div>
         
         <div class="flex justify-center items-center flex-grow">
-            <img src="./img/nasa-logo.svg" alt="NASA Logo" class="h-16">
+            <a href="index.html">
+                <img src="./img/nasa-logo.svg" alt="NASA Logo" class="h-16">
+            </a>
         </div>
 
         <div class="flex items-center space-x-4">
@@ -55,12 +57,12 @@
                         <summary>
                             News & Events
                         </summary>
-                        <ul class="p-2 bg-black rounded-t-none">
-                            <li><a class="hover:underline">All NASA News</a></li>
-                            <li><a class="hover:underline">Video Series on NASA+</a></li>
-                            <li><a class="hover:underline">Podcast</a></li>
-                            <li><a class="hover:underline">Blogs</a></li>
-                            <li><a class="hover:underline">Newsletters</a></li>
+                        <ul class="p-2 bg-black rounded-t-none z-50">
+                            <li><a href="pages/News.html" class="hover:underline">All NASA News</a></li>
+                            <li><a href="pages/Series.html" class="hover:underline">Video Series on NASA+</a></li>
+                            <li><a href="pages/Podcast.html" class="hover:underline">Podcast</a></li>
+                            <li><a href="pages/Blogs.html" class="hover:underline">Blogs</a></li>
+                            <li><a href="pages/Newsletter.html" class="hover:underline">Newsletters</a></li>
                             <li><a class="hover:underline">Social Media</a></li>
                             <li><a class="hover:underline">Media Resources</a></li>
                             <li><a class="hover:underline">Upcoming Launches & Landings</a></li>
@@ -73,7 +75,7 @@
                         <summary>
                             Multimedia
                         </summary>
-                        <ul class="p-2 bg-black rounded-t-none">
+                        <ul class="p-2 bg-black rounded-t-none z-50">
                             <li><a class="hover:underline">NASA +</a></li>
                             <li><a class="hover:underline">Images</a></li>
                             <li><a class="hover:underline">NASA TV</a></li>
@@ -91,7 +93,7 @@
     </div>
 
     <!-- TAREA 2 -->
-    <section class="relative  overflow-hidden flex">
+    <section class="relative overflow-hidden flex">
         <div id="uno"
             class=" transition-all duration-300 brightness-90  w-[100svw] h-[95svh] flex relative bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/53314471963-c1fda2df17-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
             <div class=" h-full grid " style="grid-template-rows: 80% 20%">

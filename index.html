@@ -2,13 +2,311 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NASA Clon</title>
-  <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="icon" href="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Clon</title>
+    <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="icon" href="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/78e3ab31dd.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="js/main.js"></script>
 </head>
 <body>
+    <!-- TAREA 2 -->
+    <section class="relative  overflow-hidden flex">
+        <div id="uno"
+            class=" transition-all duration-300 brightness-90  w-[100svw] h-[95svh] flex relative bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/53314471963-c1fda2df17-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover"
+            style="">
+            <div class=" h-full grid " style="grid-template-rows: 80% 20%">
+                <div class="text-white ml-8 flex flex-col gap-8 w-full h-full justify-center">
+                    <div class="text-5xl font-semibold">
+                        NASA Named 2023 <br>
+                        Best Place to Work
+                    </div>
+                    <p>
+                        For the 12th year in a row, the Partnership for Public Service named NASA the best <br>
+                        place to work among large agencies in the federal government.
+                    </p>
+                    <div
+                        class="max-w-[150px] min-h-[40px] bg-red-500 justify-center items-center flex rounded-md font-semibold text-lg">
+                        <a class="w-full h-full flex justify-center items-center  " href="">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="grid mx-8 gap-10" style="grid-template-columns: 20% 20% 30% 50%">
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            MORE THAN ASTRONAUTS
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            People of NASA
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            FOR THE BENEFIT OF ALL
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            NASA Missions
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            CONTRIBUTE TO NASA MISSIONS
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            Join Us
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white  flex  gap-4 justify-center ">
+                        <div onclick="uno()"
+                            class="border-4 border-blue-500 cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/53314471963-c1fda2df17-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="dos()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/tech-transfer-program.jpg')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="tres()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/1-pia26185-prefire-satellite-illo.jpg')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="cuatro()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/50884177063-ca5d56f984-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </div>
+        <div id="dos"
+            class="hidden transition-all brightness-90  w-[100svw] h-[95svh] flex relative bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/tech-transfer-program.jpg')] bg-no-repeat bg-center bg-cover"
+            style="">
+            <div class=" h-full grid " style="grid-template-rows: 80% 20%">
+                <div class="text-white ml-8 flex flex-col gap-8 w-full h-full justify-center">
+                    <div class="text-5xl font-semibold">
+                        Space in Your Life
+                    </div>
+                    <p>
+                        NASA’s Technology Transfer program ensures that technologies developed for <br>
+                        missions in exploration and discovery are broadly available to the public, maximizing <br>
+                        the benefit to the nation.
+                    </p>
+                    <div
+                        class="max-w-[150px] min-h-[40px] bg-red-500 justify-center items-center flex rounded-md font-semibold text-lg">
+                        <a class="w-full h-full flex justify-center items-center  " href="">
+                            NASA Spinoff
+                        </a>
+                    </div>
+                </div>
+                <div class="grid mx-8 gap-10" style="grid-template-columns: 20% 20% 20% 30%">
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            COMMERCIAL POTENTIAL
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            NASA’s Patent Portfolio
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            TECHNICAL APPLICATIONS
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            NASA’s Software Catalog
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            NEW VENTURE CREATION
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            Technology Transfer Expansion
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+    
+                        </div>
+                    </div>
+                    <div class=" h-full text-white  flex  gap-4 justify-center ">
+                        <div onclick="uno()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/53314471963-c1fda2df17-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+    
+                        </div>
+                        <div onclick="dos()"
+                            class="border-4 border-blue-500 cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/tech-transfer-program.jpg')] bg-no-repeat bg-bottom bg-cover">
+    
+                        </div>
+                        <div onclick="tres()"
+                            class=" cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/1-pia26185-prefire-satellite-illo.jpg')] bg-no-repeat bg-bottom bg-cover">
+    
+                        </div>
+                        <div onclick="cuatro()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/50884177063-ca5d56f984-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+    
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="tres"
+            class="hidden transition-all duration-300 brightness-90  w-[100svw] h-[95svh] flex relative bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/1-pia26185-prefire-satellite-illo.jpg')] bg-no-repeat bg-bottom bg-cover"
+            style="">
+            <div class=" h-full grid " style="grid-template-rows: 80% 20%">
+                <div class="text-white ml-8 flex flex-col gap-8 w-full h-full justify-center">
+                    <div class="text-5xl font-semibold">
+                        PREFIRE
+                    </div>
+                    <p>
+                        A mission designed for a pair of tiny satellites to measure a little-studied portion of the <br>
+                        radiant energy emitted by Earth, for clues about sea ice loss, ice-sheet melting, and a <br>
+                        warming Arctic.
+                    </p>
+                    <div
+                        class="max-w-[150px] min-h-[40px] bg-red-500 justify-center items-center flex rounded-md font-semibold text-lg">
+                        <a class="w-full h-full flex justify-center items-center  " href="">
+                            Mission Updates
+                        </a>
+                    </div>
+                </div>
+                <div class="grid mx-8 gap-10" style="grid-template-columns: 30% 20% 20% 50%">
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            UPCOMING LAUNCH
+                        </div>
+                        <div class="text-lg flex justify-start gap-2 items-center">
+                            GOES-U
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            UPCOMING LAUNCH
+                        </div>
+                        <div class="text-lg flex justify-start gap-2 items-center">
+                            NASA'S Boeing Crew Flight Test
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            UPCOMING LAUNCH
+                        </div>
+                        <div class="text-lg flex justify-start gap-2 items-center">
+                            NASA’s Europa Clipper
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white  flex  gap-4 justify-center ">
+                        <div onclick="uno()"
+                            class=" cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/53314471963-c1fda2df17-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="dos()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/tech-transfer-program.jpg')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="tres()"
+                            class="border-4 border-blue-500 cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/1-pia26185-prefire-satellite-illo.jpg')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="cuatro()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/50884177063-ca5d56f984-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="cuatro"
+            class="hidden transition-all duration-300 brightness-90  w-[100svw] h-[95svh] flex relative bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/50884177063-ca5d56f984-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover"
+            style="">
+            <div class=" h-full grid " style="grid-template-rows: 80% 20%">
+                <div class="text-white ml-8 flex flex-col gap-8 w-full h-full justify-center">
+                    <div class="text-5xl font-semibold">
+                        Human Exploration in Space
+                    </div>
+                    <p>
+                        Building on NASA’s 60 years of exploration experience and more than 20 years of <br>
+                        continuous human presence on the International Space Station in low Earth orbit, we <br>
+                        will extend humanity farther into space than ever before.
+                    </p>
+                    <div
+                        class="max-w-[150px] min-h-[40px] bg-red-500 justify-center items-center flex rounded-md font-semibold text-lg">
+                        <a class="w-full h-full flex justify-center items-center  " href="">
+                            Why We Go
+                        </a>
+                    </div>
+                </div>
+                <div class="grid mx-8 gap-10" style="grid-template-columns: 30% 30% 30% 50%">
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            DESTINATION
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            Low Earth Orbit
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            DESTINATION
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            Earth's Moon
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white border-t-2 border-white flex flex-col gap-4 ">
+                        <div class=" font-thin text-sm">
+                            DESTINATION
+                        </div>
+                        <div class="text-2xl flex justify-start gap-2 items-center">
+                            Mars
+                            <div class="text-center text-red-500">
+                                <ion-icon name="arrow-redo-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" h-full text-white  flex  gap-4 justify-center ">
+                        <div onclick="uno()"
+                            class=" cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/53314471963-c1fda2df17-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="dos()"
+                            class="cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/tech-transfer-program.jpg')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="tres()"
+                            class=" cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/1-pia26185-prefire-satellite-illo.jpg')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                        <div onclick="cuatro()"
+                            class="border-4 border-blue-500 cursor-pointer w-16 h-16 rounded-full bg-[url('https://www.nasa.gov/wp-content/uploads/2024/05/50884177063-ca5d56f984-k.jpg?resize=2000,1333')] bg-no-repeat bg-bottom bg-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- TAREA 3 -->
     <div class="bg-white text-white">
         <div class="text-black ml-8 text-3xl mb-10 mt-8"><strong>Featured News</strong></div>
@@ -270,10 +568,10 @@
 
     <!-- TAREA 10 -->
     <section class="w-4/5 mx-auto mb-10">
-        <div class=" text-3xl mb-10 mt-8"><strong>More Topics From NASA</strong></div>
+        <div class="text-3xl mb-10 mt-8"><strong>More Topics From NASA</strong></div>
             <div class="grid grid-cols-1 md:grid-cols-4 place-items-stretch ">
                 
-                <div class="relative w-[20rem] h-80 mr-6 p-4 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 p-4 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://www.nasa.gov/wp-content/uploads/2022/08/jsc2022e046413_orig.jpg?w=640');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Missions</h1>
@@ -285,7 +583,7 @@
                     </div>
                 </div>
         
-                <div class="relative w-[20rem] h-[40rem] mr-6 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://www.nasa.gov/wp-content/uploads/2021/03/topic-humans-in-space.jpg?w=368');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Humans In Space</h1>
@@ -297,7 +595,7 @@
                     </div>
                 </div>
         
-                <div class="relative w-[20rem] h-[40rem] mr-6 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://science.nasa.gov/wp-content/uploads/2023/06/icescapepondsample-lrg-jpg.webp');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Climate Change</h1>
@@ -309,7 +607,7 @@
                     </div>
                 </div>
 
-                <div class="relative w-[20rem] h-[40rem] mr-6 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://smd-cms.nasa.gov/wp-content/uploads/2023/06/solar-system-illustration-16x9-1.jpg');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Our Solar System</h1>
@@ -326,7 +624,7 @@
         <div class=" text-3xl mb-10 mt-8"></div>
             <div class="grid grid-cols-1 md:grid-cols-4 place-items-stretch ">
                 
-                <div class="relative w-[20rem] h-80 mr-6 p-4 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 p-4 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://science.nasa.gov/wp-content/uploads/2023/09/ngc5068-1-flat-final.jpg');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Universe</h1>
@@ -338,7 +636,7 @@
                     </div>
                 </div>
         
-                <div class="relative w-[20rem] h-[40rem] mr-6 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://science.nasa.gov/wp-content/uploads/2023/07/stsci-01h44ay5ztcv1npb227b2p650j-temp.png');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Science News</h1>
@@ -350,7 +648,7 @@
                     </div>
                 </div>
         
-                <div class="relative w-[20rem] h-[40rem] mr-6 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://www.nasa.gov/wp-content/uploads/2022/12/aero-topic-card.jpg?w=610');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Aeronautics</h1>
@@ -362,7 +660,7 @@
                     </div>
                 </div>
 
-                <div class="relative w-[20rem] h-[40rem] mr-6 shadow-lg overflow-hidden group">
+                <div class="relative w-70 h-80 mr-6 shadow-lg overflow-hidden group">
                     <div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" style="background-image: url('https://www.nasa.gov/wp-content/uploads/2022/12/nasa_technology1.png?w=640');"></div>
                     <div class="absolute bottom-4 left-4 text-white">
                         <h1 class="text-sm font-semibold">Technology</h1>

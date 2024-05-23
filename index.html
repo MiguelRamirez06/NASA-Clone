@@ -1,13 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="lofi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NASA Clon</title>
     <link rel="icon" href="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.11.1/dist/full.min.css" rel="stylesheet" type="text/css" />
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
-    
+    <!-- Navbar -->
+    <div class="bg-black text-white flex items-center justify-between px-4 py-2">
+        <div class="flex items-center space-x-4">
+            <ul class="menu menu-horizontal">
+                <li>
+                    <details>
+                        <summary>
+                            Explore
+                        </summary>
+                        <ul class="p-2 bg-black rounded-t-none">
+                            <li><a class="hover:underline">Home</a></li>
+                            <li><a class="hover:underline">Missions</a></li>
+                            <li><a class="hover:underline">Humans in Space</a></li>
+                            <li><a class="hover:underline">Earth & Climate</a></li>
+                            <li><a class="hover:underline">The Solar System</a></li>
+                            <li><a class="hover:underline">The Universe</a></li>
+                            <li><a class="hover:underline">Science</a></li>
+                            <li><a class="hover:underline">Aeronautics</a></li>
+                            <li><a class="hover:underline">Technology</a></li>
+                            <li><a class="hover:underline">Learning Resources</a></li>
+                            <li><a class="hover:underline">About NASA</a></li>
+                            <li><a class="hover:underline">Español</a></li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
+            <input type="text" placeholder="Search..." class="bg-black border-2 border-gray-300 h-6 text-xl px-4 focus:border-blue-400">
+        </div>
+        
+        <div class="flex justify-center items-center flex-grow">
+            <img src="./img/nasa-logo.svg" alt="NASA Logo" class="h-16">
+        </div>
+
+        <div class="flex items-center space-x-4">
+            <ul class="menu menu-horizontal">
+                <li>
+                    <details>
+                        <summary>
+                            News & Events
+                        </summary>
+                        <ul class="p-2 bg-black rounded-t-none">
+                            <li><a class="hover:underline">All NASA News</a></li>
+                            <li><a class="hover:underline">Video Series on NASA+</a></li>
+                            <li><a class="hover:underline">Podcast</a></li>
+                            <li><a class="hover:underline">Blogs</a></li>
+                            <li><a class="hover:underline">Newsletters</a></li>
+                            <li><a class="hover:underline">Social Media</a></li>
+                            <li><a class="hover:underline">Media Resources</a></li>
+                            <li><a class="hover:underline">Upcoming Launches & Landings</a></li>
+                            <li><a class="hover:underline">Virtual Events</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li>
+                    <details>
+                        <summary>
+                            Multimedia
+                        </summary>
+                        <ul class="p-2 bg-black rounded-t-none">
+                            <li><a class="hover:underline">NASA +</a></li>
+                            <li><a class="hover:underline">Images</a></li>
+                            <li><a class="hover:underline">NASA TV</a></li>
+                            <li><a class="hover:underline">Sounds and Ringtones</a></li>
+                            <li><a class="hover:underline">Interactives</a></li>
+                            <li><a class="hover:underline">NASA App</a></li>
+                            <li><a class="hover:underline">Podcast</a></li>
+                            <li><a class="hover:underline">e-Books</a></li>
+                            <li><a class="hover:underline">STEM Multimedia</a></li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
 </body>
 </html>
